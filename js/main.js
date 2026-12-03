@@ -5,6 +5,7 @@ const MENU = {
   espresso: [
     {
       name: 'Single Origin Espresso', price: '₹220',
+      img: 'assets/img/espresso-pour.jpg',
       desc: 'Double ristretto pulled from Chikmagalur Ratnagiri Estate.',
       tags: ['Dark Cacao', 'Molasses'],
       origin: 'Ratnagiri Estate, Chikmagalur', elevation: '1,400m', brew: '93°C • 9-Bar • 1:1.6',
@@ -13,6 +14,7 @@ const MENU = {
     },
     {
       name: 'Velvet Cortado', price: '₹260',
+      img: 'assets/img/espresso-cup.jpg',
       desc: 'Equal parts syrupy espresso and textured micro-foam.',
       tags: ['Hazelnut', 'Silky'],
       origin: 'Bababudangiri & Sidamo Blend', elevation: '1,650m', brew: '92°C • 60ml • 1:1',
@@ -21,6 +23,7 @@ const MENU = {
     },
     {
       name: 'Artisan Flat White', price: '₹290',
+      img: 'assets/img/latte-art.jpg',
       desc: 'Precision-steamed jersey milk over a double espresso base.',
       tags: ['Caramel', 'Balanced'],
       origin: 'Coorg & Huila Reserve', elevation: '1,550m', brew: '92°C • 150ml • Micro-foam',
@@ -29,6 +32,7 @@ const MENU = {
     },
     {
       name: '24K Ristretto Gold', price: '₹650', featured: true,
+      img: 'assets/img/hero-4.jpg',
       desc: 'Concentrated first-drip extraction crowned with edible 24k gold leaf.',
       tags: ['Signature', '24K Gold'],
       origin: 'Ratnagiri Reserve Micro-Lot', elevation: '1,480m', brew: '93°C • 22s First-Drip',
@@ -37,6 +41,7 @@ const MENU = {
     },
     {
       name: 'Macchiato Classico', price: '₹240',
+      img: 'assets/img/espresso-machine.jpg',
       desc: 'Double shot marked with a spoonful of sweet crema foam.',
       tags: ['Bold', 'Velvet'],
       origin: 'Chikmagalur Washed Arabica', elevation: '1,420m', brew: '93°C • 45ml • Marked',
@@ -45,6 +50,7 @@ const MENU = {
     },
     {
       name: 'Affogato Noir', price: '₹340',
+      img: 'assets/img/cafe-table.jpg',
       desc: 'Hot double espresso poured over artisanal Madagascar vanilla gelato.',
       tags: ['Gelato', 'Rich'],
       origin: 'Kerehaklu Estate, India', elevation: '1,350m', brew: '93°C • Tableside Pour',
@@ -55,6 +61,7 @@ const MENU = {
   pourover: [
     {
       name: 'Panama Geisha Pour Over', price: '₹1,200', featured: true,
+      img: 'assets/img/pourover.jpg',
       desc: 'Boquete micro-lot brewed tableside in a V60 crystal dripper.',
       tags: ['Jasmine', 'Bergamot'],
       origin: 'Boquete, Chiriquí, Panama', elevation: '1,850m', brew: '93°C • V60 • 1:16',
@@ -63,6 +70,7 @@ const MENU = {
     },
     {
       name: 'Kyoto Slow Drip', price: '₹480',
+      img: 'assets/img/cold-brew.jpg',
       desc: '14-hour ice-water tower extraction, served over hand-carved ice.',
       tags: ['Floral', 'Cacao Nib'],
       origin: 'Guji Natural, Ethiopia', elevation: '2,050m', brew: '4°C • 14h Glass Tower',
@@ -71,6 +79,7 @@ const MENU = {
     },
     {
       name: 'Ethiopian Yirgacheffe', price: '₹420',
+      img: 'assets/img/barista-pour.jpg',
       desc: 'Washed heirloom varietal with tea-like clarity and citrus lift.',
       tags: ['Peach', 'Earl Grey'],
       origin: 'Gedeb, Yirgacheffe', elevation: '2,100m', brew: '94°C • V60 • 2:45',
@@ -79,6 +88,7 @@ const MENU = {
     },
     {
       name: 'Chikmagalur Honey Chemex', price: '₹360',
+      img: 'assets/img/coffee-cherries.jpg',
       desc: 'Red-honey processed Arabica with lush stone-fruit sweetness.',
       tags: ['Fig', 'Brown Sugar'],
       origin: 'Balmaadi Estate, India', elevation: '1,520m', brew: '92°C • Chemex • 1:15',
@@ -87,6 +97,7 @@ const MENU = {
     },
     {
       name: 'Siphon Reserve', price: '₹540',
+      img: 'assets/img/roast-beans.jpg',
       desc: 'Vacuum-brewed Kenyan AA for theatrical aroma and crisp acidity.',
       tags: ['Blackcurrant', 'Winey'],
       origin: 'Nyeri, Kenya', elevation: '1,900m', brew: '94°C • Halogen Vacuum',
@@ -95,6 +106,7 @@ const MENU = {
     },
     {
       name: 'Colombian Gesha Aeropress', price: '₹620',
+      img: 'assets/img/espresso-grinds.jpg',
       desc: 'Inverted pressure extraction highlighting candied tangerine.',
       tags: ['Citrus', 'Clean'],
       origin: 'Huila, Colombia', elevation: '1,950m', brew: '91°C • Inverted • 1:14',
@@ -105,6 +117,7 @@ const MENU = {
   signature: [
     {
       name: 'Bliss Noir', price: '₹420', featured: true,
+      img: 'assets/img/hero-4.jpg',
       desc: 'Applewood-smoked 70% dark chocolate mocha with sea-salt crema.',
       tags: ['Smoked', 'Dark Choc'],
       origin: 'House Dark Roast & Idukki Cacao', elevation: '1,450m', brew: '92°C • Smoked Cloche',
@@ -113,6 +126,7 @@ const MENU = {
     },
     {
       name: 'Saffron Rose Latte', price: '₹390',
+      img: 'assets/img/latte-art.jpg',
       desc: 'Kashmiri kesar and Damascus rosewater infused into velvety espresso.',
       tags: ['Kesar', 'Floral'],
       origin: 'Pampore Saffron & Coorg Arabica', elevation: '1,500m', brew: '91°C • Infused Micro-foam',
@@ -121,6 +135,7 @@ const MENU = {
     },
     {
       name: 'Cardamom Jaggery Cortado', price: '₹320',
+      img: 'assets/img/cafe-table.jpg',
       desc: 'Crushed green elaichi and palm jaggery melted into double espresso.',
       tags: ['Spiced', 'Heritage'],
       origin: 'Idukki Spice & Chikmagalur', elevation: '1,400m', brew: '92°C • Spiced Ristretto',
@@ -129,6 +144,7 @@ const MENU = {
     },
     {
       name: 'Truffle Hazelnut Mocha', price: '₹460',
+      img: 'assets/img/beans.jpg',
       desc: 'Roasted Piedmont hazelnut praline with a whisper of black truffle.',
       tags: ['Nutty', 'Decadent'],
       origin: 'Piedmont & Ratnagiri Estate', elevation: '1,420m', brew: '92°C • Praline Emulsion',
@@ -137,6 +153,7 @@ const MENU = {
     },
     {
       name: 'Spiced Tonka Cappuccino', price: '₹380',
+      img: 'assets/img/espresso-cup.jpg',
       desc: 'Grated tonka bean and Madagascar vanilla dusted over micro-foam.',
       tags: ['Vanilla', 'Warm'],
       origin: 'Single-Estate Mysore Nuggets', elevation: '1,380m', brew: '92°C • Velvety Foam',
@@ -145,6 +162,7 @@ const MENU = {
     },
     {
       name: 'Filter Kaapi Royale', price: '₹280',
+      img: 'assets/img/espresso-pour.jpg',
       desc: 'Traditional brass-decanted South Indian chicory-free Reserve.',
       tags: ['Heritage', 'Velvet'],
       origin: 'Baba Budangiri, Karnataka', elevation: '1,500m', brew: '95°C • Brass Davara',
@@ -155,6 +173,7 @@ const MENU = {
   cold: [
     {
       name: '72-Hour Nitro Cold Brew', price: '₹340', featured: true,
+      img: 'assets/img/cold-brew.jpg',
       desc: 'Nitrogen-infused cold extraction with a cascading stout-like head.',
       tags: ['Creamy', 'Zero Sugar'],
       origin: 'Chikmagalur & Sumatra Blend', elevation: '1,550m', brew: '3°C • 72h Steep + N2',
@@ -163,6 +182,7 @@ const MENU = {
     },
     {
       name: 'Artisanal Espresso Tonic', price: '₹320',
+      img: 'assets/img/cafe-table.jpg',
       desc: 'Botanical quinine tonic, rosemary sprig, and bright Ethiopian shot.',
       tags: ['Crisp', 'Citrus'],
       origin: 'Yirgacheffe Washed', elevation: '2,000m', brew: '93°C Shot • Chilled Tonic',
@@ -171,6 +191,7 @@ const MENU = {
     },
     {
       name: 'Cascara Fizz', price: '₹290',
+      img: 'assets/img/coffee-cherries.jpg',
       desc: 'Sparkling sun-dried coffee cherry infusion with blood orange.',
       tags: ['Hibiscus', 'Refreshing'],
       origin: 'Panama Boquete Husk', elevation: '1,800m', brew: 'Cold Steep • Carbonated',
@@ -179,6 +200,7 @@ const MENU = {
     },
     {
       name: 'Salted Caramel Cold Foam', price: '₹360',
+      img: 'assets/img/latte-art.jpg',
       desc: 'Slow-steeped cold brew topped with whipped Fleur de Sel cream.',
       tags: ['Sweet', 'Savory'],
       origin: 'Colombian Supremo', elevation: '1,650m', brew: '4°C • 24h Steep',
@@ -187,6 +209,7 @@ const MENU = {
     },
     {
       name: 'Barrel-Aged Cold Brew', price: '₹450',
+      img: 'assets/img/roast-beans.jpg',
       desc: 'Rested 30 days in charred oak barrels for bourbon-like depth.',
       tags: ['Oak', 'Vanilla'],
       origin: 'El Salvador Bourbon Lot', elevation: '1,700m', brew: '30-Day Charred Oak',
@@ -195,6 +218,7 @@ const MENU = {
     },
     {
       name: 'Coconut Cold Brew', price: '₹330',
+      img: 'assets/img/pourover.jpg',
       desc: 'Tender coconut water topped with a silky cold-brew float.',
       tags: ['Tropical', 'Light'],
       origin: 'Malabar & Coorg Reserve', elevation: '1,350m', brew: 'Chilled • Layered Float',
@@ -205,6 +229,7 @@ const MENU = {
   patisserie: [
     {
       name: 'Pain au Chocolat Noir', price: '₹280',
+      img: 'assets/img/croissant.jpg',
       desc: '27-layer French butter croissant folded around Valrhona batons.',
       tags: ['Flaky', 'Valrhona'],
       origin: 'Normandy Butter & 70% Valrhona', elevation: 'Artisan Bake', brew: '27-Layer Lamination',
@@ -213,6 +238,7 @@ const MENU = {
     },
     {
       name: 'Toasted Almond Croissant', price: '₹280',
+      img: 'assets/img/croissant.jpg',
       desc: 'Twice-baked with frangipane cream and caramelized almond flakes.',
       tags: ['Nutty', 'Warm'],
       origin: 'Mamra Almonds & French Butter', elevation: 'Artisan Bake', brew: 'Twice-Baked • 195°C',
@@ -221,6 +247,7 @@ const MENU = {
     },
     {
       name: 'Espresso Tiramisu Jar', price: '₹360', featured: true,
+      img: 'assets/img/tiramisu.jpg',
       desc: 'Mascarpone zabaglione layered with Bliss Noir-soaked savoiardi.',
       tags: ['Signature', 'Rich'],
       origin: 'Lombardy Mascarpone & Bliss Noir', elevation: 'Chilled Set', brew: '24h Cold-Set',
@@ -229,6 +256,7 @@ const MENU = {
     },
     {
       name: 'Burnt Basque Cheesecake', price: '₹380',
+      img: 'assets/img/tiramisu.jpg',
       desc: 'Caramelized crust with a molten, vanilla-bean custard center.',
       tags: ['Creamy', 'Crust'],
       origin: 'San Sebastián Style • Vanilla Bean', elevation: 'Artisan Bake', brew: 'High-Heat Caramelized',
@@ -237,6 +265,7 @@ const MENU = {
     },
     {
       name: '24K Hazelnut Rocher Tart', price: '₹420',
+      img: 'assets/img/beans.jpg',
       desc: 'Crisp cacao pâte sucrée filled with gianduja ganache.',
       tags: ['Gold Leaf', 'Crisp'],
       origin: 'Piedmont Gianduja & 24K Gold', elevation: 'Patisserie Bench', brew: 'Tempered Ganache',
@@ -245,6 +274,7 @@ const MENU = {
     },
     {
       name: 'Pistachio Kunafa Croissant', price: '₹340',
+      img: 'assets/img/croissant.jpg',
       desc: 'Crisp kataifi pastry and roasted Iranian pistachio praline.',
       tags: ['Crunchy', 'Pistachio'],
       origin: 'Iranian Pistachio & Kataifi', elevation: 'Artisan Bake', brew: 'Butter-Toasted Crunch',
@@ -526,6 +556,7 @@ const hasFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').m
     const meta = CATEGORY_META[category];
 
     const catEl = document.getElementById('tastingCategory');
+    const imgEl = document.getElementById('tastingImg');
     const featEl = document.getElementById('tastingFeatured');
     const titleEl = document.getElementById('tastingTitle');
     const priceEl = document.getElementById('tastingPrice');
@@ -535,11 +566,13 @@ const hasFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').m
     const elevEl = document.getElementById('tastingElevation');
     const brewEl = document.getElementById('tastingBrew');
     const profileEl = document.getElementById('tastingProfile');
+    const pairImgEl = document.getElementById('tastingPairingImg');
     const pairNameEl = document.getElementById('tastingPairingName');
     const pairPriceEl = document.getElementById('tastingPairingPrice');
     const pairNoteEl = document.getElementById('tastingPairingNote');
     const reserveLink = document.getElementById('tastingReserveLink');
 
+    if (imgEl && item.img) { imgEl.src = item.img; imgEl.alt = item.name; }
     if (catEl && meta) catEl.textContent = meta.num;
     if (featEl) featEl.hidden = !item.featured;
     if (titleEl) titleEl.textContent = item.name;
@@ -562,6 +595,7 @@ const hasFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').m
     const paired = findMenuItemByName(item.pairing);
     if (paired && pairingBtn) {
       activePairingName = paired.item.name;
+      if (pairImgEl && paired.item.img) { pairImgEl.src = paired.item.img; pairImgEl.alt = paired.item.name; }
       if (pairNameEl) pairNameEl.textContent = paired.item.name;
       if (pairPriceEl) pairPriceEl.textContent = paired.item.price;
       if (pairNoteEl) pairNoteEl.textContent = paired.item.desc;
@@ -845,16 +879,23 @@ const hasFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').m
 
   function sizeSection() {
     if (window.innerWidth <= 768) { section.style.height = ''; return; }
-    section.style.height = `${track.scrollWidth - window.innerWidth + window.innerHeight + 160}px`;
+    const maxShift = Math.max(0, track.scrollWidth - window.innerWidth + 80);
+    if (maxShift <= 0) {
+      section.style.height = 'auto';
+      track.style.transform = '';
+      return;
+    }
+    section.style.height = `${window.innerHeight + maxShift}px`;
   }
 
   function update() {
     if (window.innerWidth <= 768) return;
+    const maxShift = Math.max(0, track.scrollWidth - window.innerWidth + 80);
+    if (maxShift <= 0) return;
     const rect = section.getBoundingClientRect();
     const totalScroll = section.offsetHeight - window.innerHeight;
     if (totalScroll <= 0) return;
     const progress = Math.min(Math.max(-rect.top / totalScroll, 0), 1);
-    const maxShift = track.scrollWidth - window.innerWidth + 80;
     track.style.transform = `translate3d(${-progress * maxShift}px, 0, 0)`;
     if (bar) bar.style.width = `${progress * 100}%`;
   }

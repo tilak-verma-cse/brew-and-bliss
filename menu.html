@@ -106,6 +106,10 @@
     <aside class="tasting-drawer" id="tastingDrawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="tastingTitle">
       <button type="button" class="drawer-close" id="tastingClose" aria-label="Close tasting sheet">&times;</button>
       <div class="tasting-drawer-inner">
+        <div class="tasting-media">
+          <img id="tastingImg" src="assets/img/hero-4.jpg" alt="" width="960" height="640" />
+          <div class="tasting-media-scrim" aria-hidden="true"></div>
+        </div>
         <div class="tasting-meta-top">
           <span class="section-eyebrow" id="tastingCategory">01 / ESPRESSO BAR</span>
           <span class="tasting-featured" id="tastingFeatured" hidden>&#10022; Signature</span>
@@ -131,12 +135,15 @@
         <div class="tasting-section">
           <span class="spec-label">Sommelier&rsquo;s Pairing</span>
           <button type="button" class="pairing-card" id="tastingPairingBtn">
-            <div class="pairing-card-top">
-              <strong id="tastingPairingName"></strong>
-              <span id="tastingPairingPrice"></span>
+            <img id="tastingPairingImg" class="pairing-thumb" src="" alt="" width="64" height="64" />
+            <div class="pairing-card-body">
+              <div class="pairing-card-top">
+                <strong id="tastingPairingName"></strong>
+                <span id="tastingPairingPrice"></span>
+              </div>
+              <p id="tastingPairingNote"></p>
+              <span class="pairing-cue">Inspect Pairing &rarr;</span>
             </div>
-            <p id="tastingPairingNote"></p>
-            <span class="pairing-cue">Inspect Pairing &rarr;</span>
           </button>
         </div>
 

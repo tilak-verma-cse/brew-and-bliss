@@ -27,14 +27,14 @@ html {
   font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.65;
-  overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 
 body {
   background: var(--espresso);
   color: var(--ivory);
-  overflow-x: hidden;
+  overflow-x: clip;
   cursor: none;
 }
 
@@ -830,13 +830,26 @@ body.hero-ready .hero-actions { transition-delay: 0.48s; }
 }
 .tasting-drawer.is-open { transform: translateX(0); }
 .drawer-close {
-  position: sticky; top: 0; float: right; width: 38px; height: 38px;
+  position: absolute; top: 1.25rem; right: 1.25rem; z-index: 3; width: 38px; height: 38px;
   border-radius: 50%; border: 1px solid var(--border-gold);
   color: var(--gold-bright); font-size: 1.4rem; display: grid; place-items: center;
   background: rgba(18, 11, 7, 0.9); transition: background-color 0.25s ease, color 0.25s ease;
 }
 .drawer-close:hover { background: var(--gold); color: var(--espresso); }
-.tasting-drawer-inner { display: grid; gap: 1.4rem; padding-top: 0.5rem; }
+.tasting-drawer-inner { display: grid; gap: 1.4rem; padding-top: 0.25rem; }
+.tasting-media {
+  position: relative; border-radius: 16px; overflow: hidden;
+  border: 1px solid var(--border-gold); aspect-ratio: 16 / 10;
+}
+.tasting-media img {
+  width: 100%; height: 100%; object-fit: cover;
+  transform: scale(1.06); transition: transform 0.9s var(--ease-expo);
+}
+.tasting-drawer.is-open .tasting-media img { transform: scale(1); }
+.tasting-media-scrim {
+  position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(to top, rgba(18, 11, 7, 0.65), transparent 55%);
+}
 .tasting-meta-top { display: flex; align-items: center; gap: 0.9rem; flex-wrap: wrap; }
 .tasting-meta-top .section-eyebrow { margin-bottom: 0; }
 .tasting-featured { font-size: 0.66rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-bright); border: 1px solid var(--border-gold); padding: 0.2rem 0.6rem; border-radius: 999px; }
@@ -859,10 +872,16 @@ body.hero-ready .hero-actions { transition-delay: 0.48s; }
 .profile-bar-fill { height: 100%; width: 0%; background: var(--gold-grad); border-radius: 999px; transition: width 0.8s var(--ease-expo); }
 .tasting-drawer.is-open .profile-bar-fill { width: var(--pct, 0%); }
 .pairing-card {
-  width: 100%; text-align: left; padding: 1.1rem 1.25rem; border-radius: 14px;
+  width: 100%; text-align: left; padding: 1rem 1.15rem; border-radius: 14px;
   background: var(--roast); border: 1px solid var(--border-gold);
+  display: flex; align-items: center; gap: 1rem;
   transition: border-color 0.3s ease, transform 0.3s var(--ease-expo);
 }
+.pairing-thumb {
+  width: 64px; height: 64px; border-radius: 10px; object-fit: cover;
+  border: 1px solid var(--border-gold); flex-shrink: 0;
+}
+.pairing-card-body { flex: 1; min-width: 0; }
 .pairing-card:hover { border-color: var(--gold-bright); transform: translateY(-2px); }
 .pairing-card-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.3rem; }
 .pairing-card-top strong { font-family: var(--font-display); font-size: 1.25rem; color: var(--ivory); font-weight: 500; }
