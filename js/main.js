@@ -443,7 +443,7 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
     const name = document.getElementById('resName').value.trim();
     const guests = document.getElementById('resGuests').value;
     const date = document.getElementById('resDate').value;
-    if (successMsg) successMsg.textContent = `Thank you, ${name}. Your table for ${guests} on ${date} at 12 Lavelle Road is confirmed.`;
+    if (successMsg) successMsg.textContent = `Thank you, ${name}. Your table for ${guests} on ${date} at Bidholi, Dehradun is confirmed.`;
     form.style.display = 'none';
     successBox.classList.add('is-visible');
     successBox.setAttribute('aria-hidden', 'false');
