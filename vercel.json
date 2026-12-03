@@ -1,5 +1,11 @@
 {
   "framework": null,
+  "rewrites": [
+    {
+      "source": "/assets/:path*",
+      "destination": "https://cdn.jsdelivr.net/gh/tilak-verma-cse/brew-and-bliss@76588b0f63acf4399876cf9300583752090569c7/assets/:path*"
+    }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",

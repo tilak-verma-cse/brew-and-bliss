@@ -45,11 +45,11 @@ const MENU = {
 };
 
 const CATEGORY_META = {
-  espresso: { num: '01 / ESPRESSO BAR', title: 'Espresso Bar', desc: 'Precision 9-bar extractions pulled from single-estate Chikmagalur and Ethiopian lots.', img: 'assets/img/crema-detail.jpg' },
+  espresso: { num: '01 / ESPRESSO BAR', title: 'Espresso Bar', desc: 'Precision 9-bar extractions pulled from single-estate Chikmagalur and Ethiopian lots.', img: 'assets/img/espresso-cup.jpg' },
   pourover: { num: '02 / POUR OVER', title: 'Pour Over & Slow Brew', desc: 'Hand-poured crystal V60, Chemex, and 14-hour Kyoto ice-drip extractions.', img: 'assets/img/pourover.jpg' },
-  signature: { num: '03 / SIGNATURES', title: 'Signature Creations', desc: 'Bespoke house infusions marrying rare spices, smoked cacao, and espresso.', img: 'assets/img/hero-4.jpg' },
-  cold: { num: '04 / COLD BAR', title: 'Cold Bar', desc: '72-hour cold extractions, nitro cascades, and botanical espresso tonics.', img: 'assets/img/carafe-detail.jpg' },
-  patisserie: { num: '05 / PATISSERIE', title: 'Patisserie', desc: 'Laminated French viennoiserie and single-origin cacao desserts.', img: 'assets/img/beans.jpg' }
+  signature: { num: '03 / SIGNATURES', title: 'Signature Creations', desc: 'Bespoke house infusions marrying rare spices, smoked cacao, and espresso.', img: 'assets/img/latte-art.jpg' },
+  cold: { num: '04 / COLD BAR', title: 'Cold Bar', desc: '72-hour cold extractions, nitro cascades, and botanical espresso tonics.', img: 'assets/img/cold-brew.jpg' },
+  patisserie: { num: '05 / PATISSERIE', title: 'Patisserie', desc: 'Laminated French viennoiserie and single-origin cacao desserts.', img: 'assets/img/croissant.jpg' }
 };
 
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -350,14 +350,19 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
   if (!lightbox || !img || !caption || !items.length) return;
 
   let idx = 0;
+  function visibleItems() { return items.filter((it) => !it.classList.contains('is-hidden')); }
   function show(i) {
-    idx = (i + items.length) % items.length;
-    img.src = items[idx].dataset.src || '';
-    caption.textContent = items[idx].dataset.title || '';
+    const vis = visibleItems();
+    if (!vis.length) return;
+    idx = (i + vis.length) % vis.length;
+    img.src = vis[idx].dataset.src || '';
+    caption.textContent = vis[idx].dataset.title || '';
   }
-  items.forEach((item, i) => {
+  items.forEach((item) => {
     item.addEventListener('click', () => {
-      show(i);
+      const vis = visibleItems();
+      const vIdx = vis.indexOf(item);
+      show(vIdx >= 0 ? vIdx : 0);
       lightbox.classList.add('is-open');
       lightbox.setAttribute('aria-hidden', 'false');
     });
