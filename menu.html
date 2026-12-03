@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <div class="page-transition" aria-hidden="true"></div>
+  <div class="page-transition" aria-hidden="true"><div class="page-transition-crest"><span>B&amp;B</span></div></div>
   <div class="grain-overlay" aria-hidden="true"></div>
   <div class="cursor-dot" aria-hidden="true"></div>
   <div class="cursor-ring" aria-hidden="true"><span class="cursor-label"></span></div>
@@ -60,6 +60,11 @@
         <span class="section-eyebrow">CURATED OFFERINGS</span>
         <h1 class="section-title">The Signature Menu</h1>
         <p class="section-desc">Each cup is calibrated to order. Prices in Indian Rupees (&#8377;).</p>
+        <div class="page-hero-actions">
+          <button type="button" class="btn btn-outline magnetic" data-open-sommelier data-cursor="Curate">
+            <span class="btn-text">Consult the Sommelier &#10022;</span>
+          </button>
+        </div>
       </div>
     </section>
 
@@ -73,6 +78,8 @@
           <button class="menu-tab" role="tab" aria-selected="false" data-category="patisserie">Patisserie</button>
           <div class="menu-tab-indicator" aria-hidden="true"></div>
         </div>
+
+        <p class="menu-hint">Select any offering to open its Sommelier Tasting Sheet &amp; pairing notes.</p>
 
         <div class="menu-layout">
           <aside class="menu-sticky-card">
@@ -94,6 +101,50 @@
         <p class="menu-footnote">Prices in &#8377;, exclusive of applicable taxes. Please inform us of any allergies.</p>
       </div>
     </section>
+
+    <div class="drawer-backdrop" id="tastingBackdrop" aria-hidden="true"></div>
+    <aside class="tasting-drawer" id="tastingDrawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="tastingTitle">
+      <button type="button" class="drawer-close" id="tastingClose" aria-label="Close tasting sheet">&times;</button>
+      <div class="tasting-drawer-inner">
+        <div class="tasting-meta-top">
+          <span class="section-eyebrow" id="tastingCategory">01 / ESPRESSO BAR</span>
+          <span class="tasting-featured" id="tastingFeatured" hidden>&#10022; Signature</span>
+        </div>
+        <div class="tasting-head">
+          <h2 id="tastingTitle">24K Ristretto Gold</h2>
+          <span class="tasting-price" id="tastingPrice">&#8377;650</span>
+        </div>
+        <p class="tasting-desc" id="tastingDesc"></p>
+        <div class="tasting-tags" id="tastingTags"></div>
+
+        <div class="tasting-specs">
+          <div class="tasting-spec"><span class="spec-label">Origin</span><span class="spec-val" id="tastingOrigin"></span></div>
+          <div class="tasting-spec"><span class="spec-label">Elevation</span><span class="spec-val" id="tastingElevation"></span></div>
+          <div class="tasting-spec"><span class="spec-label">Extraction</span><span class="spec-val" id="tastingBrew"></span></div>
+        </div>
+
+        <div class="tasting-section">
+          <span class="spec-label">Sensory Profile</span>
+          <div class="tasting-profile" id="tastingProfile"></div>
+        </div>
+
+        <div class="tasting-section">
+          <span class="spec-label">Sommelier&rsquo;s Pairing</span>
+          <button type="button" class="pairing-card" id="tastingPairingBtn">
+            <div class="pairing-card-top">
+              <strong id="tastingPairingName"></strong>
+              <span id="tastingPairingPrice"></span>
+            </div>
+            <p id="tastingPairingNote"></p>
+            <span class="pairing-cue">Inspect Pairing &rarr;</span>
+          </button>
+        </div>
+
+        <a href="reserve.html" class="btn btn-primary btn-submit magnetic" id="tastingReserveLink" data-cursor="Book">
+          <span class="btn-text">Reserve a Tasting</span><span class="btn-shine"></span>
+        </a>
+      </div>
+    </aside>
   </main>
 
   <footer class="site-footer">

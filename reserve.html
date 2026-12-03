@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <div class="page-transition" aria-hidden="true"></div>
+  <div class="page-transition" aria-hidden="true"><div class="page-transition-crest"><span>B&amp;B</span></div></div>
   <div class="grain-overlay" aria-hidden="true"></div>
   <div class="cursor-dot" aria-hidden="true"></div>
   <div class="cursor-ring" aria-hidden="true"><span class="cursor-label"></span></div>
@@ -59,6 +59,11 @@
       <div class="container">
         <div class="res-split">
           <div class="res-form-wrap">
+            <div class="tasting-banner" id="tastingBanner" hidden>
+              <span class="tasting-banner-label">Curated Selection</span>
+              <strong id="tastingBannerText"></strong>
+              <button type="button" class="tasting-banner-clear" id="tastingBannerClear" aria-label="Clear selection">&times;</button>
+            </div>
             <form class="res-form" id="reservationForm" novalidate data-reveal>
               <div class="form-grid">
                 <div class="field"><input type="text" id="resName" name="name" required placeholder=" " autocomplete="name" /><label for="resName">Full Name</label><span class="field-error">Please enter your name</span></div>
@@ -89,10 +94,39 @@
             </form>
 
             <div class="res-success" id="resSuccess" aria-hidden="true">
-              <svg viewBox="0 0 64 64" class="success-check"><circle cx="32" cy="32" r="28" fill="none" stroke="#d4af37" stroke-width="2" /><path d="M20,33 L28,41 L45,24" fill="none" stroke="#e8c872" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
-              <h3>Your Table Awaits</h3>
-              <p id="resSuccessMsg">We have reserved your seat at Bidholi, Dehradun.</p>
-              <button type="button" class="btn btn-outline" id="resReset">Make Another Booking</button>
+              <p id="resSuccessMsg" class="res-success-lead">We have reserved your seat at Bidholi, Dehradun.</p>
+              <div class="invite-pass-stage">
+                <div class="invite-pass" id="invitePass">
+                  <div class="invite-pass-glare" aria-hidden="true"></div>
+                  <div class="invite-pass-inner">
+                    <div class="invite-pass-top">
+                      <span class="invite-crest">B&amp;B</span>
+                      <span class="invite-type">PRIVATE INVITATION</span>
+                      <span class="invite-num" id="passNumber">NO. 042</span>
+                    </div>
+                    <div class="invite-pass-center">
+                      <span class="invite-eyebrow">BIDHOLI NOCTURNE</span>
+                      <h3 class="invite-guest" id="passGuest">Honored Guest</h3>
+                    </div>
+                    <div class="invite-pass-meta">
+                      <div><span>Date</span><strong id="passDate">&mdash;</strong></div>
+                      <div><span>Seating</span><strong id="passTime">&mdash;</strong></div>
+                      <div><span>Party</span><strong id="passGuests">&mdash;</strong></div>
+                    </div>
+                    <div class="invite-pass-tasting" id="passTastingRow" hidden>
+                      <span>Curated Selection</span>
+                      <strong id="passTasting"></strong>
+                    </div>
+                    <div class="invite-pass-foot">BIDHOLI, NEAR UPES COLLEGE &middot; DEHRADUN</div>
+                  </div>
+                </div>
+              </div>
+              <div class="res-success-actions">
+                <button type="button" class="btn btn-primary magnetic" id="downloadPassBtn" data-cursor="Save">
+                  <span class="btn-text">Download Invitation (PNG)</span><span class="btn-shine"></span>
+                </button>
+                <button type="button" class="btn btn-outline magnetic" id="resReset">Make Another Booking</button>
+              </div>
             </div>
           </div>
 
