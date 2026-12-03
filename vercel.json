@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/assets/:path*",
-      "destination": "https://cdn.jsdelivr.net/gh/tilak-verma-cse/brew-and-bliss@d942b0b54a3cb7ef4286bd0d0360aca498629693/assets/:path*"
+      "destination": "https://cdn.jsdelivr.net/gh/tilak-verma-cse/brew-and-bliss@f84561d0373ede9322a55e918591af6cde4bac43/assets/:path*"
     }
   ],
   "headers": [
