@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Brew &amp; Bliss</title>
+  <meta name="description" content="Inside Brew &amp; Bliss: editorial photography of our espresso bar, rare micro-lots, and nocturnal sanctuary." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%230b0705'/%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%23d4af37' stroke-width='2'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' fill='%23f3dc8c' font-family='Georgia,serif' font-size='22'%3EB%26B%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Italiana&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-transition" aria-hidden="true"></div>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span class="cursor-label"></span></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" data-cursor="Home"><span class="logo-mark">B&amp;B</span><span class="logo-text">Brew &amp; Bliss</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="story.html" class="nav-link">Our Story</a>
+        <a href="experiences.html" class="nav-link">Experiences</a>
+        <a href="gallery.html" class="nav-link active" aria-current="page">Gallery</a>
+        <a href="reserve.html" class="nav-link nav-cta magnetic" data-cursor="Book">Reserve</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="menu.html" class="mobile-link">Signature Menu</a>
+      <a href="story.html" class="mobile-link">Our Story</a>
+      <a href="experiences.html" class="mobile-link">Experiences</a>
+      <a href="gallery.html" class="mobile-link">Gallery</a>
+      <a href="reserve.html" class="mobile-link">Reserve a Table</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <picture class="page-hero-bg"><source srcset="assets/img/roast-macro.webp" type="image/webp" /><img src="assets/img/roast-macro.jpg" alt="Brew &amp; Bliss Gallery" width="1200" height="1600" /></picture>
+      <div class="page-hero-scrim"></div>
+      <div class="container page-hero-content">
+        <span class="section-eyebrow">ATMOSPHERE &amp; ART</span>
+        <h1 class="section-title">Inside the Sanctuary</h1>
+        <p class="section-desc">Moments of extraction, gold leaf, and quiet evening warmth.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="gallery-filters" role="tablist" aria-label="Gallery Filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="coffee">Coffee</button>
+          <button class="filter-btn" data-filter="roast">Roast &amp; Beans</button>
+          <button class="filter-btn" data-filter="space">Space</button>
+        </div>
+
+        <div class="gallery-masonry" id="galleryGrid">
+          <figure class="gallery-item clip-reveal" data-reveal data-cat="space" data-title="Lavelle Road Nocturne" data-src="assets/img/hero-4.jpg" data-cursor="View">
+            <picture><source srcset="assets/img/hero-4.webp" type="image/webp" /><img src="assets/img/hero-4.jpg" alt="Steaming black and gold coffee cup on Nero Marquina marble" width="1920" height="1080" loading="lazy" /></picture>
+            <figcaption>Lavelle Road Nocturne</figcaption>
+          </figure>
+          <figure class="gallery-item clip-reveal" data-reveal data-cat="coffee" data-title="Crystal V60 Extraction" data-src="assets/img/pourover.jpg" data-cursor="View">
+            <picture><source srcset="assets/img/pourover.webp" type="image/webp" /><img src="assets/img/pourover.jpg" alt="Glass V60 pour-over extraction" width="1200" height="1600" loading="lazy" /></picture>
+            <figcaption>Crystal V60 Extraction</figcaption>
+          </figure>
+          <figure class="gallery-item clip-reveal" data-reveal data-cat="roast" data-title="24K Gold-Flecked Roast" data-src="assets/img/beans.jpg" data-cursor="View">
+            <picture><source srcset="assets/img/beans.webp" type="image/webp" /><img src="assets/img/beans.jpg" alt="Dark roasted coffee beans with 24k gold leaf" width="1200" height="1200" loading="lazy" /></picture>
+            <figcaption>24K Gold-Flecked Roast</figcaption>
+          </figure>
+          <figure class="gallery-item clip-reveal" data-reveal data-cat="coffee" data-title="Gold-Rimmed Crema" data-src="assets/img/crema-detail.jpg" data-cursor="View">
+            <picture><source srcset="assets/img/crema-detail.webp" type="image/webp" /><img src="assets/img/crema-detail.jpg" alt="Gold-rimmed espresso cup detail" width="1200" height="1200" loading="lazy" /></picture>
+            <figcaption>Gold-Rimmed Crema</figcaption>
+          </figure>
+          <figure class="gallery-item clip-reveal" data-reveal data-cat="coffee" data-title="Amber Pour-Over Carafe" data-src="assets/img/carafe-detail.jpg" data-cursor="View">
+            <picture><source srcset="assets/img/carafe-detail.webp" type="image/webp" /><img src="assets/img/carafe-detail.jpg" alt="Amber coffee carafe detail" width="1200" height="1200" loading="lazy" /></picture>
+            <figcaption>Amber Pour-Over Carafe</figcaption>
+          </figure>
+          <figure class="gallery-item clip-reveal" data-reveal data-cat="roast" data-title="Single-Origin Micro-Lot" data-src="assets/img/roast-macro.jpg" data-cursor="View">
+            <picture><source srcset="assets/img/roast-macro.webp" type="image/webp" /><img src="assets/img/roast-macro.jpg" alt="Macro view of roasted coffee beans" width="1200" height="1600" loading="lazy" /></picture>
+            <figcaption>Single-Origin Micro-Lot</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Gallery preview">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&lsaquo;</button>
+      <div class="lightbox-content">
+        <img id="lightboxImg" src="" alt="" />
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+      </div>
+      <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&rsaquo;</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-giant" aria-hidden="true">BREW &amp; BLISS</div>
+      <div class="footer-grid">
+        <div class="footer-col"><h4>Sanctuary</h4><p>12 Lavelle Road, Shanthala Nagar<br />Bengaluru, Karnataka 560001</p></div>
+        <div class="footer-col"><h4>Explore</h4><p><a href="menu.html">Signature Menu</a><br /><a href="story.html">Our Story</a><br /><a href="experiences.html">Experiences</a></p></div>
+        <div class="footer-col"><h4>Visit</h4><p><a href="gallery.html">Gallery</a><br /><a href="reserve.html">Reservations</a><br />concierge@brewandbliss.in</p></div>
+        <div class="footer-col"><h4>Private Dispatch</h4><form class="newsletter-form" id="newsletterForm"><input type="email" placeholder="Your email for micro-lot drops" required aria-label="Newsletter email" /><button type="submit" aria-label="Subscribe">&rarr;</button></form></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Brew &amp; Bliss. Crafted in Darkness. Served in Gold.</span>
+        <a href="#" class="back-to-top magnetic" data-cursor="Top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

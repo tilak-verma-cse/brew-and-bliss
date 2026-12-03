@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experiences — Brew &amp; Bliss</title>
+  <meta name="description" content="Private Reserve Omakase tastings, Brewing Masterclasses, and Private Salon bookings at Brew &amp; Bliss Bengaluru." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%230b0705'/%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%23d4af37' stroke-width='2'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' fill='%23f3dc8c' font-family='Georgia,serif' font-size='22'%3EB%26B%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Italiana&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-transition" aria-hidden="true"></div>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span class="cursor-label"></span></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" data-cursor="Home"><span class="logo-mark">B&amp;B</span><span class="logo-text">Brew &amp; Bliss</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="story.html" class="nav-link">Our Story</a>
+        <a href="experiences.html" class="nav-link active" aria-current="page">Experiences</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="reserve.html" class="nav-link nav-cta magnetic" data-cursor="Book">Reserve</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="menu.html" class="mobile-link">Signature Menu</a>
+      <a href="story.html" class="mobile-link">Our Story</a>
+      <a href="experiences.html" class="mobile-link">Experiences</a>
+      <a href="gallery.html" class="mobile-link">Gallery</a>
+      <a href="reserve.html" class="mobile-link">Reserve a Table</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <picture class="page-hero-bg"><source srcset="assets/img/hero-4.webp" type="image/webp" /><img src="assets/img/hero-4.jpg" alt="Private Coffee Experiences" width="1920" height="1080" /></picture>
+      <div class="page-hero-scrim"></div>
+      <div class="container page-hero-content">
+        <span class="section-eyebrow">BESPOKE SESSIONS</span>
+        <h1 class="section-title">Curated Experiences</h1>
+        <p class="section-desc">Intimate tastings, sensory masterclasses, and private evening salons.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container exp-stack">
+        <!-- 1. Reserve Omakase -->
+        <div class="reserve-split" data-reveal>
+          <div class="reserve-media clip-reveal" data-reveal>
+            <picture><source srcset="assets/img/hero-4.webp" type="image/webp" /><img src="assets/img/hero-4.jpg" alt="The Reserve Omakase" width="1920" height="1080" loading="lazy" /></picture>
+          </div>
+          <div class="reserve-card">
+            <div class="reserve-card-inner">
+              <div class="section-numeral">I</div>
+              <span class="section-eyebrow">PRIVATE TASTING</span>
+              <h2 class="section-title">The Reserve Omakase</h2>
+              <p>A 60-minute, four-course sensory flight guided by our Head Roaster. Taste rare Panama Geisha, barrel-aged cold brew, and a 24k gold-leaf espresso pairing.</p>
+              <ul class="reserve-list">
+                <li>4 Curated Micro-Lot Extractions</li>
+                <li>Paired Single-Origin Cacao &amp; Patisserie</li>
+                <li>Take-Home 100g Signed Roast Tin</li>
+              </ul>
+              <div class="reserve-footer">
+                <div class="reserve-price-tag"><span class="price-label">Per Guest</span><span class="price-value">&#8377;2,500</span></div>
+                <a href="reserve.html" class="btn btn-primary magnetic" data-cursor="Book"><span class="btn-text">Book Omakase</span><span class="btn-shine"></span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Brewing Masterclass -->
+        <div class="reserve-split reserve-split--reverse" data-reveal>
+          <div class="reserve-media clip-reveal" data-reveal>
+            <picture><source srcset="assets/img/pourover.webp" type="image/webp" /><img src="assets/img/pourover.jpg" alt="Brewing Masterclass" width="1200" height="1600" loading="lazy" /></picture>
+          </div>
+          <div class="exp-box">
+            <div class="section-numeral">II</div>
+            <span class="section-eyebrow">2 HOURS &bull; HANDS-ON</span>
+            <h2 class="section-title">Brewing Masterclass</h2>
+            <p>Master water chemistry, grind distribution, V60 pour-over geometry, and espresso dialing alongside our senior baristas.</p>
+            <div class="reserve-footer">
+              <div class="reserve-price-tag"><span class="price-label">Per Guest</span><span class="price-value">&#8377;3,500</span></div>
+              <a href="reserve.html" class="btn btn-outline magnetic" data-cursor="Book"><span class="btn-text">Request Seat</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Private Salon -->
+        <div class="reserve-split" data-reveal>
+          <div class="reserve-media clip-reveal" data-reveal>
+            <picture><source srcset="assets/img/beans.webp" type="image/webp" /><img src="assets/img/beans.jpg" alt="Private Salon" width="1200" height="1200" loading="lazy" /></picture>
+          </div>
+          <div class="exp-box">
+            <div class="section-numeral">III</div>
+            <span class="section-eyebrow">UP TO 12 GUESTS</span>
+            <h2 class="section-title">The Private Salon</h2>
+            <p>Reserve our velvet-lined evening salon for private gatherings, bespoke coffee-cocktail pairings, and curated patisserie platters.</p>
+            <div class="reserve-footer">
+              <div class="reserve-price-tag"><span class="price-label">Pricing</span><span class="price-value">On Request</span></div>
+              <a href="reserve.html" class="btn btn-outline magnetic" data-cursor="Inquire"><span class="btn-text">Inquire Now</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section-pad faq-section">
+      <div class="container faq-wrap">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">GOOD TO KNOW</span>
+          <h2 class="section-title">Frequently Asked</h2>
+        </div>
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false"><span>How far in advance should I book the Reserve Omakase?</span><span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>We recommend booking at least 48 hours ahead, as each evening session is strictly limited to 6 seats.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false"><span>Do you offer decaf or dairy-free alternatives?</span><span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>Yes—Swiss Water decaf Colombian lots and house-made oat, almond, and macadamia milks are available for all beverages.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false"><span>Is walk-in seating available?</span><span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>Walk-in guests are always welcome at our espresso bar counter, subject to availability.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false"><span>Can I purchase whole beans to brew at home?</span><span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>All 14 single-origin micro-lots are available in 100g and 250g nitrogen-flushed tins, ground to order if preferred.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-giant" aria-hidden="true">BREW &amp; BLISS</div>
+      <div class="footer-grid">
+        <div class="footer-col"><h4>Sanctuary</h4><p>12 Lavelle Road, Shanthala Nagar<br />Bengaluru, Karnataka 560001</p></div>
+        <div class="footer-col"><h4>Explore</h4><p><a href="menu.html">Signature Menu</a><br /><a href="story.html">Our Story</a><br /><a href="experiences.html">Experiences</a></p></div>
+        <div class="footer-col"><h4>Visit</h4><p><a href="gallery.html">Gallery</a><br /><a href="reserve.html">Reservations</a><br />concierge@brewandbliss.in</p></div>
+        <div class="footer-col"><h4>Private Dispatch</h4><form class="newsletter-form" id="newsletterForm"><input type="email" placeholder="Your email for micro-lot drops" required aria-label="Newsletter email" /><button type="submit" aria-label="Subscribe">&rarr;</button></form></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Brew &amp; Bliss. Crafted in Darkness. Served in Gold.</span>
+        <a href="#" class="back-to-top magnetic" data-cursor="Top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

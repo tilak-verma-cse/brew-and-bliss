@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew &amp; Bliss — Crafted in Darkness. Served in Gold.</title>
+  <meta name="description" content="Brew &amp; Bliss is an exclusive luxury specialty coffee house at 12 Lavelle Road, Bengaluru." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%230b0705'/%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%23d4af37' stroke-width='2'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' fill='%23f3dc8c' font-family='Georgia,serif' font-size='22'%3EB%26B%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Italiana&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-transition" aria-hidden="true"></div>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span class="cursor-label"></span></div>
+
+  <!-- Preloader (Home only, once per session) -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <svg viewBox="0 0 120 120" class="preloader-cup">
+        <defs>
+          <clipPath id="cupClip"><path d="M25,35 L95,35 L86,92 C85,99 78,104 70,104 L50,104 C42,104 35,99 34,92 Z" /></clipPath>
+          <linearGradient id="coffeeGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#c8a27a" /><stop offset="40%" stop-color="#5c361e" /><stop offset="100%" stop-color="#1a110c" />
+          </linearGradient>
+        </defs>
+        <path d="M25,35 L95,35 L86,92 C85,99 78,104 70,104 L50,104 C42,104 35,99 34,92 Z" fill="none" stroke="rgba(212,175,55,0.4)" stroke-width="1.5" />
+        <path d="M93,45 C107,45 109,68 91,72" fill="none" stroke="rgba(212,175,55,0.45)" stroke-width="1.5" stroke-linecap="round" />
+        <g clip-path="url(#cupClip)"><rect id="preloaderLiquid" x="20" y="105" width="80" height="80" fill="url(#coffeeGrad)" /></g>
+      </svg>
+      <div class="preloader-monogram">B&amp;B</div>
+      <div class="preloader-line"><span></span></div>
+      <div class="preloader-counter"><span id="preloaderPercent">0</span>%</div>
+    </div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" data-cursor="Home">
+        <span class="logo-mark">B&amp;B</span>
+        <span class="logo-text">Brew &amp; Bliss</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="story.html" class="nav-link">Our Story</a>
+        <a href="experiences.html" class="nav-link">Experiences</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="reserve.html" class="nav-link nav-cta magnetic" data-cursor="Book">Reserve</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="menu.html" class="mobile-link">Signature Menu</a>
+      <a href="story.html" class="mobile-link">Our Story</a>
+      <a href="experiences.html" class="mobile-link">Experiences</a>
+      <a href="gallery.html" class="mobile-link">Gallery</a>
+      <a href="reserve.html" class="mobile-link">Reserve a Table</a>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- Hero with Background Video -->
+    <section class="hero" id="hero">
+      <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="assets/video/hero-poster.jpg" aria-hidden="true">
+        <source src="assets/video/hero.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <div class="hero-frame" aria-hidden="true"></div>
+      <div class="hero-side hero-side--left" aria-hidden="true">EST &middot; MMXXVI</div>
+      <div class="hero-side hero-side--right" aria-hidden="true">BENGALURU &middot; 12&deg;58&prime;N</div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow" data-reveal>12 LAVELLE ROAD &bull; BENGALURU</div>
+        <h1 class="hero-title" data-split>
+          <span class="line-wrap"><span class="line">Crafted in Darkness.</span></span>
+          <span class="line-wrap"><span class="line gold-foil">Served in Gold.</span></span>
+        </h1>
+        <p class="hero-subtitle" data-reveal>
+          An intimate sanctuary of rare single-origin micro-lots, 72-hour cold extractions, and gold-leafed espresso alchemy.
+        </p>
+        <div class="hero-actions" data-reveal>
+          <a href="menu.html" class="btn btn-primary magnetic" data-cursor="Taste">
+            <span class="btn-text">Explore the Menu</span><span class="btn-shine"></span>
+          </a>
+          <a href="reserve.html" class="btn btn-outline magnetic" data-cursor="Book">
+            <span class="btn-text">Reserve a Table</span>
+          </a>
+        </div>
+      </div>
+
+      <a href="reserve.html" class="hero-badge magnetic" aria-label="Reserve a Table" data-cursor="Book">
+        <svg viewBox="0 0 120 120" class="badge-svg">
+          <defs><path id="badgeCircle" d="M60,60 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0" /></defs>
+          <text class="badge-text"><textPath href="#badgeCircle">RESERVE A TABLE &bull; BREW &amp; BLISS &bull; </textPath></text>
+        </svg>
+        <span class="badge-center">&#10022;</span>
+      </a>
+    </section>
+
+    <!-- Marquee -->
+    <section class="marquee-section" aria-label="Highlights">
+      <div class="marquee-track marquee-track--forward">
+        <div class="marquee-content">
+          <span>Single Origin</span><span class="bean-doodle">&#10022;</span>
+          <span>Hand Roasted</span><span class="bean-doodle">&#10022;</span>
+          <span>24K Gold Leaf</span><span class="bean-doodle">&#10022;</span>
+          <span>72-Hour Cold Brew</span><span class="bean-doodle">&#10022;</span>
+          <span>Single Origin</span><span class="bean-doodle">&#10022;</span>
+          <span>Hand Roasted</span><span class="bean-doodle">&#10022;</span>
+          <span>24K Gold Leaf</span><span class="bean-doodle">&#10022;</span>
+          <span>72-Hour Cold Brew</span><span class="bean-doodle">&#10022;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story Teaser -->
+    <section class="section-pad">
+      <div class="container story-grid">
+        <div class="story-visual">
+          <div class="story-arch clip-reveal" data-reveal>
+            <picture>
+              <source srcset="assets/img/pourover.webp" type="image/webp" />
+              <img src="assets/img/pourover.jpg" alt="Glass V60 pour-over carafe" width="1200" height="1600" loading="lazy" decoding="async" />
+            </picture>
+          </div>
+          <div class="story-inset clip-reveal" data-reveal>
+            <picture>
+              <source srcset="assets/img/beans.webp" type="image/webp" />
+              <img src="assets/img/beans.jpg" alt="Roasted coffee beans with gold flakes" width="1200" height="1200" loading="lazy" decoding="async" />
+            </picture>
+          </div>
+        </div>
+        <div class="story-content">
+          <div class="section-numeral" data-reveal>I</div>
+          <span class="section-eyebrow" data-reveal>THE PHILOSOPHY</span>
+          <h2 class="section-title" data-reveal>Where Time Slows &amp; Aroma Lingers</h2>
+          <p class="story-lead drop-cap" data-reveal>
+            Born in the quiet canopy of Lavelle Road, Brew &amp; Bliss treats coffee not as a morning rush, but as a nocturnal art form.
+          </p>
+          <a href="story.html" class="btn btn-outline magnetic" data-cursor="Read">
+            <span class="btn-text">Discover Our Story &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Trio -->
+    <section class="section-pad trio-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-numeral">II</div>
+          <span class="section-eyebrow">ICONIC POURS</span>
+          <h2 class="section-title">The Signature Trio</h2>
+        </div>
+        <div class="trio-grid">
+          <a href="menu.html" class="trio-card clip-reveal" data-reveal data-cursor="Taste">
+            <picture>
+              <source srcset="assets/img/crema-detail.webp" type="image/webp" />
+              <img src="assets/img/crema-detail.jpg" alt="24K Ristretto Gold" width="1200" height="1200" loading="lazy" decoding="async" />
+            </picture>
+            <div class="trio-info">
+              <h3>24K Ristretto Gold</h3>
+              <span>&#8377;650</span>
+            </div>
+          </a>
+          <a href="menu.html" class="trio-card clip-reveal" data-reveal data-cursor="Taste">
+            <picture>
+              <source srcset="assets/img/carafe-detail.webp" type="image/webp" />
+              <img src="assets/img/carafe-detail.jpg" alt="Panama Geisha Pour Over" width="1200" height="1200" loading="lazy" decoding="async" />
+            </picture>
+            <div class="trio-info">
+              <h3>Panama Geisha</h3>
+              <span>&#8377;1,200</span>
+            </div>
+          </a>
+          <a href="menu.html" class="trio-card clip-reveal" data-reveal data-cursor="Taste">
+            <picture>
+              <source srcset="assets/img/roast-macro.webp" type="image/webp" />
+              <img src="assets/img/roast-macro.jpg" alt="Bliss Noir Smoked Mocha" width="1200" height="1600" loading="lazy" decoding="async" />
+            </picture>
+            <div class="trio-info">
+              <h3>Bliss Noir</h3>
+              <span>&#8377;420</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Omakase Teaser Band -->
+    <section class="section-pad">
+      <div class="container reserve-split">
+        <div class="reserve-media clip-reveal" data-reveal>
+          <picture>
+            <source srcset="assets/img/hero-4.webp" type="image/webp" />
+            <img src="assets/img/hero-4.jpg" alt="The Reserve Omakase tasting" width="1920" height="1080" loading="lazy" decoding="async" />
+          </picture>
+        </div>
+        <div class="reserve-card">
+          <div class="reserve-card-inner">
+            <div class="section-numeral">III</div>
+            <span class="section-eyebrow">PRIVATE TASTING</span>
+            <h2 class="section-title">The Reserve Omakase</h2>
+            <p>An intimate 60-minute, four-course sensory flight guided by our Head Roaster. Limited to 6 seats per evening.</p>
+            <div class="reserve-footer">
+              <div class="reserve-price-tag">
+                <span class="price-label">Per Guest</span>
+                <span class="price-value">&#8377;2,500</span>
+              </div>
+              <a href="experiences.html" class="btn btn-primary magnetic" data-cursor="Explore">
+                <span class="btn-text">Explore Experiences</span><span class="btn-shine"></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Two-Column Testimonials -->
+    <section class="section-pad testimonials">
+      <div class="container testimonial-split">
+        <div class="testimonial-img clip-reveal" data-reveal>
+          <picture>
+            <source srcset="assets/img/beans.webp" type="image/webp" />
+            <img src="assets/img/beans.jpg" alt="Gold-flecked coffee beans" width="1200" height="1200" loading="lazy" decoding="async" />
+          </picture>
+        </div>
+        <div class="testimonial-carousel" id="testimonialCarousel">
+          <div class="testimonial-quote-mark" aria-hidden="true">&ldquo;</div>
+          <div class="testimonial-track" id="testimonialTrack">
+            <blockquote class="testimonial-slide active">
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="quote">&ldquo;The Panama Geisha pour-over here is transcendent—jasmine and bergamot in liquid form.&rdquo;</p>
+              <cite>&mdash; Aarav Mehta, Culinary Critic</cite>
+            </blockquote>
+            <blockquote class="testimonial-slide">
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="quote">&ldquo;Walking into Brew &amp; Bliss feels like entering a velvet-lined speakeasy. The Bliss Noir is unforgettable.&rdquo;</p>
+              <cite>&mdash; Ananya Rao, Architect</cite>
+            </blockquote>
+            <blockquote class="testimonial-slide">
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="quote">&ldquo;The Reserve Omakase changed how I understand coffee. Pure theater in gold.&rdquo;</p>
+              <cite>&mdash; Vikramaditya Sen, Collector</cite>
+            </blockquote>
+          </div>
+          <div class="testimonial-dots" id="testimonialDots">
+            <button class="t-dot active" aria-label="Testimonial 1"></button>
+            <button class="t-dot" aria-label="Testimonial 2"></button>
+            <button class="t-dot" aria-label="Testimonial 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation CTA Band -->
+    <section class="section-pad cta-band">
+      <div class="container cta-band-inner" data-reveal>
+        <span class="section-eyebrow">12 LAVELLE ROAD, BENGALURU</span>
+        <h2 class="section-title">Your Table Awaits</h2>
+        <p>Open daily from 08:00 AM to 11:30 PM. Reserve your seat at the espresso bar or salon.</p>
+        <a href="reserve.html" class="btn btn-primary magnetic" data-cursor="Book">
+          <span class="btn-text">Reserve Now</span><span class="btn-shine"></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-giant" aria-hidden="true">BREW &amp; BLISS</div>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Sanctuary</h4>
+          <p>12 Lavelle Road, Shanthala Nagar<br />Bengaluru, Karnataka 560001</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <p><a href="menu.html">Signature Menu</a><br /><a href="story.html">Our Story</a><br /><a href="experiences.html">Experiences</a></p>
+        </div>
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <p><a href="gallery.html">Gallery</a><br /><a href="reserve.html">Reservations</a><br />concierge@brewandbliss.in</p>
+        </div>
+        <div class="footer-col">
+          <h4>Private Dispatch</h4>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email for micro-lot drops" required aria-label="Newsletter email" />
+            <button type="submit" aria-label="Subscribe">&rarr;</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Brew &amp; Bliss. Crafted in Darkness. Served in Gold.</span>
+        <a href="#hero" class="back-to-top magnetic" data-cursor="Top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

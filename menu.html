@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Signature Menu — Brew &amp; Bliss</title>
+  <meta name="description" content="Explore Brew &amp; Bliss's curated espresso bar, rare Panama Geisha pour overs, signature creations, cold bar, and artisanal patisserie." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%230b0705'/%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%23d4af37' stroke-width='2'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' fill='%23f3dc8c' font-family='Georgia,serif' font-size='22'%3EB%26B%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Italiana&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-transition" aria-hidden="true"></div>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span class="cursor-label"></span></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" data-cursor="Home">
+        <span class="logo-mark">B&amp;B</span>
+        <span class="logo-text">Brew &amp; Bliss</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link active" aria-current="page">Menu</a>
+        <a href="story.html" class="nav-link">Our Story</a>
+        <a href="experiences.html" class="nav-link">Experiences</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="reserve.html" class="nav-link nav-cta magnetic" data-cursor="Book">Reserve</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="menu.html" class="mobile-link">Signature Menu</a>
+      <a href="story.html" class="mobile-link">Our Story</a>
+      <a href="experiences.html" class="mobile-link">Experiences</a>
+      <a href="gallery.html" class="mobile-link">Gallery</a>
+      <a href="reserve.html" class="mobile-link">Reserve a Table</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <picture class="page-hero-bg">
+        <source srcset="assets/img/hero-4.webp" type="image/webp" />
+        <img src="assets/img/hero-4.jpg" alt="Brew &amp; Bliss Signature Menu" width="1920" height="1080" />
+      </picture>
+      <div class="page-hero-scrim"></div>
+      <div class="container page-hero-content">
+        <span class="section-eyebrow">CURATED OFFERINGS</span>
+        <h1 class="section-title">The Signature Menu</h1>
+        <p class="section-desc">Each cup is calibrated to order. Prices in Indian Rupees (&#8377;).</p>
+      </div>
+    </section>
+
+    <section class="menu section-pad">
+      <div class="container">
+        <div class="menu-tabs" role="tablist" aria-label="Menu Categories">
+          <button class="menu-tab active" role="tab" aria-selected="true" data-category="espresso">Espresso Bar</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-category="pourover">Pour Over &amp; Slow Brew</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-category="signature">Signature Creations</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-category="cold">Cold Bar</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-category="patisserie">Patisserie</button>
+          <div class="menu-tab-indicator" aria-hidden="true"></div>
+        </div>
+
+        <div class="menu-layout">
+          <aside class="menu-sticky-card">
+            <div class="menu-sticky-media">
+              <img id="menuCategoryImg" src="assets/img/crema-detail.jpg" alt="Espresso Bar" width="1200" height="1200" />
+              <div class="menu-sticky-overlay">
+                <span class="section-eyebrow" id="menuCategoryEyebrow">01 / ESPRESSO BAR</span>
+                <h2 id="menuCategoryTitle">Espresso Bar</h2>
+                <p id="menuCategoryDesc">Precision 9-bar extractions pulled from single-estate Chikmagalur and Ethiopian lots.</p>
+              </div>
+            </div>
+          </aside>
+
+          <div class="menu-list-single" id="menuGrid" role="tabpanel">
+            <!-- Populated dynamically by js/main.js -->
+          </div>
+        </div>
+
+        <p class="menu-footnote">Prices in &#8377;, exclusive of applicable taxes. Please inform us of any allergies.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-giant" aria-hidden="true">BREW &amp; BLISS</div>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Sanctuary</h4>
+          <p>12 Lavelle Road, Shanthala Nagar<br />Bengaluru, Karnataka 560001</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <p><a href="menu.html">Signature Menu</a><br /><a href="story.html">Our Story</a><br /><a href="experiences.html">Experiences</a></p>
+        </div>
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <p><a href="gallery.html">Gallery</a><br /><a href="reserve.html">Reservations</a><br />concierge@brewandbliss.in</p>
+        </div>
+        <div class="footer-col">
+          <h4>Private Dispatch</h4>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email for micro-lot drops" required aria-label="Newsletter email" />
+            <button type="submit" aria-label="Subscribe">&rarr;</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Brew &amp; Bliss. Crafted in Darkness. Served in Gold.</span>
+        <a href="#" class="back-to-top magnetic" data-cursor="Top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
